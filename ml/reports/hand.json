@@ -1,12 +1,12 @@
 {
   "hand_dev": {
     "model": {
-      "type": 0.9833,
-      "amount": 1.0,
+      "type": 1.0,
+      "amount": 0.9833,
       "date": 1.0,
       "name": 0.75,
-      "category": 0.9615,
-      "all_correct": 0.9667,
+      "category": 1.0,
+      "all_correct": 0.9833,
       "messages": 60
     },
     "rules": {
@@ -22,10 +22,10 @@
   "hand_final": {
     "model": {
       "type": 0.9833,
-      "amount": 0.9833,
+      "amount": 1.0,
       "date": 1.0,
-      "name": 0.7551,
-      "category": 0.9231,
+      "name": 0.6531,
+      "category": 0.8846,
       "all_correct": 0.9333,
       "messages": 60
     },

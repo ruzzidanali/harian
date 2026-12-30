@@ -1,6 +1,6 @@
 # Harian: design
 
-**Status:** approved 30 December 2026. Part 1 is built. "Harian" (daily) is a working name. This replaces the Ofis software office plan.
+**Status:** approved 30 December 2026. Parts 1 and 2 are built. "Harian" (daily) is a working name. This replaces the Ofis software office plan.
 
 ## Intent
 A private app on Ruzzidan's iPhone that keeps track of money in and out, bills, tasks and a short diary from quick messages like "lunch 12". A small AI model that he trains himself reads the messages. A demo with made-up data goes on his portfolio.

@@ -66,9 +66,9 @@ def load_hand(path: Path) -> list[dict]:
     return rows
 
 
-def model_path() -> Path:
+def model_path(public: bool = False) -> Path:
     """A model that learned from your corrections is private, so it is kept where Git ignores it."""
-    mine = (HERE / "private" / "corrections_train.jsonl").exists()
+    mine = not public and (HERE / "private" / "corrections_train.jsonl").exists()
     return HERE / ("private" if mine else "data") / "brain.pt"
 
 

@@ -58,4 +58,10 @@ body { background: var(--paper); color: var(--ink); font-family: var(--font-sans
 .btn:disabled { opacity: 0.4; }
 .btn-line { min-height: 2.75rem; padding: 0.5rem 0.9rem; border-radius: 0.5rem; border: 1.5px solid var(--edge); color: var(--ink); }
 .btn-line:hover { border-color: var(--ink); }
+.field { display: block; width: 100%; min-height: 2.75rem; padding: 0.45rem 0.7rem; border: 1.5px solid var(--edge); border-radius: 0.5rem; background: var(--paper); color: var(--ink); font-size: 1rem; }
+.field:focus { border-color: var(--ink); }
+html[data-typing] .tabs { display: none; }
+html[data-typing] form:has(#composer) { padding-bottom: 0.75rem; }
+/* A row you just added: the highlighter passes over it, then fades. */
+.fresh { --fade: 1; background: linear-gradient(color-mix(in srgb, var(--color-amount) calc(var(--fade) * 45%), transparent) 0 0) no-repeat left / 100% 100%; }
 }

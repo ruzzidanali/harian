@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import check from "../../../ml/reports/check.json";
-import hand from "../../../ml/reports/hand.json";
+import check from "../../../../ml/reports/check.json";
+import hand from "../../../../ml/reports/hand.json";
 
 export const metadata: Metadata = { title: "How it works" };
 
@@ -41,7 +41,7 @@ export default function Page() {
       </ol>
 
       <h2>How it was taught</h2>
-      <p>It started knowing nothing, with about 600,000 random numbers. It practised on 12,000 made-up messages in BM, English and a mix, some with typos and short forms such as “mkn” and “esk”. After every batch the numbers moved slightly towards the right answers.</p>
+      <p>It started knowing nothing, with about 600,000 random numbers. It practised on about 14,000 made-up messages in BM, English and a mix, some with typos and short forms such as “mkn” and “esk”. After every batch the numbers moved slightly towards the right answers.</p>
 
       <h2>Is it better than simple rules?</h2>
       <p>Overall, yes. The rules are plain code: look for known words, take the last number as the amount. Both sat the same tests.</p>
@@ -53,7 +53,7 @@ export default function Page() {
       <h2>What it gets wrong</h2>
       <ul className="mt-4 list-disc space-y-3 pl-6">
         <li><b>Categories of words it never met.</b> It put “baju melayu” under family instead of shopping.</li>
-        <li><b>Amounts, once in a while.</b> On the hand-written test the plain rules found every amount and the model missed one. That is why you always confirm before saving.</li>
+        <li><b>Amounts, once in a while.</b> It found every amount in the hand-written test, but not in all the made-up ones. That is why you always confirm before saving.</li>
         <li><b>Being too sure.</b> It can still sound certain about nonsense, so the app also asks when a name or an amount is missing.</li>
         <li><b>Anything outside its six kinds of message.</b> It cannot chat, and it does not know facts.</li>
       </ul>

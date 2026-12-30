@@ -1,11 +1,11 @@
 {
   "model": {
-    "type": 0.9793,
-    "amount": 0.9987,
-    "date": 0.9651,
-    "name": 0.7947,
-    "category": 0.7186,
-    "all_correct": 0.876,
+    "type": 0.976,
+    "amount": 0.9973,
+    "date": 0.945,
+    "name": 0.8186,
+    "category": 0.7206,
+    "all_correct": 0.864,
     "messages": 1500
   },
   "rules": {

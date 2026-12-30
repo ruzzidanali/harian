@@ -12,6 +12,7 @@ Run:  python -m ml.train
 
 import json
 import random
+import sys
 
 import torch
 from torch.nn.functional import cross_entropy
@@ -84,7 +85,8 @@ def train(rows: list[dict], check: list[dict] | None, rounds: int = 30, patience
 if __name__ == "__main__":
     data, check = HERE / "data", load_jsonl(HERE / "data" / "check.jsonl")
     extra = HERE / "private" / "corrections_train.jsonl"
-    mine = load_jsonl(extra) * 5 if extra.exists() else []  # yours are real, so they count five times
+    public = "--public" in sys.argv  # ignore your corrections, for the model on the website
+    mine = load_jsonl(extra) * 5 if extra.exists() and not public else []  # yours are real, so they count five times
 
     print("Step 1: how well does it cope with new words?")
     test_model, best_round = train(load_jsonl(data / "train.jsonl") + mine, check)
@@ -95,5 +97,5 @@ if __name__ == "__main__":
 
     print(f"\nStep 2: learn from everything for {best_round} rounds")
     model, _ = train(load_jsonl(data / "full.jsonl") + mine, None, rounds=best_round)
-    torch.save(model.state_dict(), model_path())
-    print(f"Saved {model_path()}. Now run: python -m ml.score")
+    torch.save(model.state_dict(), model_path(public))
+    print(f"Saved {model_path(public)}. Now run: python -m ml.score")

@@ -15,7 +15,7 @@ const noSideScroll = async (page: Page) =>
 
 test("reads a message", async ({ page }) => {
   const bad = watch(page);
-  await page.goto("/");
+  await page.goto("/try");
   await expect(page.getByTestId("item")).toHaveCount(2);
   await page.getByLabel("Your message").fill("Lunch 12.50");
   await expect(page.getByTestId("item")).toHaveText(/Money out.*Food.*RM12\.50/s);

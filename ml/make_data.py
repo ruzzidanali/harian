@@ -41,6 +41,7 @@ INCOME, BILL, TASK, DIARY = (halves(read_phrases(n)) for n in ("income", "bill",
 # ---------------------------------------------------------------- patterns
 # {n} name   {a} amount   {p} past date   {f} future date   {e} every month...
 # {gen} a number in a product name   {bare} just a day, as in "due 5"
+# {small} an amount from 1 to 60
 # {q} a number that is NOT money    {t} time    {who} a person
 # Pattern lists for "check" are never used in training.
 PATTERNS = {
@@ -269,6 +270,8 @@ def fill(pattern: str, kind: str, names: list[str], r: random.Random) -> Labelle
             out += mark(future(r), "DATE")
         elif piece == "{q}":
             out += plain(str(r.randint(1, 12)))
+        elif piece == "{small}":  # small whole numbers look like dates and quantities, so practise them
+            out += mark(r.choice(["", "", "rm"]) + str(r.randint(1, 60)), "AMOUNT")
         elif piece == "{gen}":  # iphone 15, ps 5, series 9
             out += [(tok, "I-NAME") for tok in split_tokens(str(r.randint(2, 18)))]
         elif piece == "{bare}":  # due 5
@@ -355,12 +358,27 @@ def make_split(name: str, size: int, seed: int) -> list[dict]:
     return rows
 
 
+def basics(name: str, seed: int) -> list[dict]:
+    """Every phrase we know in the plainest messages, such as "dinner 20". People send these most,
+    so the model must not miss any, and random picking alone would skip some."""
+    r = random.Random(seed)
+    rows = []
+    sources = [("expense", c, EXPENSE[c][name]) for c in CATEGORIES] + [("income", None, INCOME[name])]
+    for kind, category, names in sources:
+        for phrase in names:
+            for pattern in ("{n} {small}", "{n} {a}", "{n} {small} {p}"):
+                made = fill(pattern, kind, [phrase], r)
+                rows.append({"tokens": [t for t, _ in made], "tags": [g for _, g in made], "type": kind,
+                             "category": category, "pattern": "basics"})
+    return rows
+
+
 def save(path: Path, rows: list[dict]) -> None:
     path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows), "utf-8")
 
 
 if __name__ == "__main__":
-    save(HERE / "data" / "train.jsonl", make_split("train", 12_000, seed=1))
-    save(HERE / "data" / "full.jsonl", make_split("full", 12_000, seed=3))
+    save(HERE / "data" / "train.jsonl", make_split("train", 12_000, seed=1) + basics("train", seed=4))
+    save(HERE / "data" / "full.jsonl", make_split("full", 12_000, seed=3) + basics("full", seed=5))
     save(HERE / "data" / "check.jsonl", make_split("check", 1_500, seed=2))
-    print("Saved 12,000 training messages (twice: with and without the check phrases) and 1,500 check messages in ml/data/")
+    print("Saved about 14,000 training messages (twice: with and without the check phrases) and 1,500 check messages in ml/data/")
