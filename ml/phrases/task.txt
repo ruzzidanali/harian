@@ -1,0 +1,171 @@
+call plumber
+call mak
+call bank
+call tukang aircond
+telefon ayah
+telefon pejabat tanah
+email boss
+email client
+email hr
+reply email client
+reply whatsapp ali
+whatsapp photographer
+hantar kereta servis
+hantar report
+hantar claim
+hantar baju dobi
+send invoice
+send quotation
+submit claim
+submit report
+submit tax form
+buat slide
+buat laporan
+buat passport
+buat appointment gigi
+book dewan
+book flight
+book hotel
+book dentist
+tempah katering
+tempah baju
+beli susu
+beli barang dapur
+beli hadiah mak
+beli tiket bas
+buy groceries
+buy present for adik
+buy cat food
+ambil baju
+ambil parcel
+ambil adik sekolah
+pick up parcel
+pick up cake
+pergi klinik
+pergi bank
+pergi jpj
+pergi masjid
+pergi gym
+renew road tax
+renew passport
+renew lesen
+renew insurans
+kemas rumah
+kemas bilik
+basuh kereta
+basuh baju
+clean room
+clean homestay
+kemas homestay
+siram pokok
+potong rumput
+buang sampah
+repair paip
+repair laptop
+baiki lampu
+tukar mentol
+tukar tayar
+cuci aircond
+meeting
+meeting client
+meeting dengan boss
+meeting with team
+interview
+jumpa client
+jumpa photographer
+jumpa ustaz
+lunch dengan ali
+dinner with family
+fix bug login
+fix website
+deploy website
+push code
+review code
+update resume
+update portfolio
+update cv
+apply job
+study react
+belajar python
+baca buku
+finish report
+siapkan laporan
+siapkan kerja
+prepare presentation
+print dokumen
+scan ic
+backup laptop
+check email
+check tayar
+check booking homestay
+follow up client
+follow up payment
+kursus kahwin
+isi borang nikah
+cari cincin
+cari photographer
+hantar kad kahwin
+gunting rambut
+isi minyak
+topup tng
+beli 2 tiket wayang
+print 3 copy ic
+beli 5 kotak air
+bayar saman
+call contractor
+call klinik
+telefon hotel
+email lecturer
+hantar surat
+hantar parcel
+buat kad kahwin
+buat website
+book hall
+order cake
+order baju
+beli tayar
+beli ubat
+buy milk
+pay ali back
+pulangkan buku
+pulangkan duit ali
+pick up mak
+ambil mak
+ambil cincin
+ambil kereta
+pergi kedai
+pergi pasar
+pergi dentist
+tukar minyak hitam
+tukar password
+wash car
+wash dishes
+vacuum rumah
+iron baju
+gosok baju
+lipat baju
+masak
+appointment klinik
+appointment doctor
+class
+kelas
+exam
+online meeting
+zoom dengan client
+standup meeting
+design logo
+test app
+write report
+tulis blog
+belajar masak
+learn docker basics
+update excel
+cancel subscription
+check bil
+scan resit
+renew domain
+jumpa mak andam
+fitting baju
+survey hotel
+check in guest
+siapkan bilik homestay

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": 0.9793,
+    "amount": 0.9987,
+    "date": 0.9651,
+    "name": 0.7947,
+    "category": 0.7186,
+    "all_correct": 0.876,
+    "messages": 1500
+  },
+  "rules": {
+    "type": 0.7213,
+    "amount": 0.912,
+    "date": 0.2037,
+    "name": 0.1991,
+    "category": 0.6766,
+    "all_correct": 0.4007,
+    "messages": 1500
+  }
+}

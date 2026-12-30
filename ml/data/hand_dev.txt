@@ -1,0 +1,62 @@
+# Written by hand, not by the generator. Used while improving the data.
+# type/category | message with <n:name> <a:amount> <d:date>
+expense/food | <n:lunch> <a:12>
+expense/food | <n:nasi lemak> <a:3.50> <d:pagi tadi>
+expense/food | <n:kfc> dengan kawan <a:rm45>
+expense/food | <a:8> untuk <n:teh ais> dan roti
+expense/food | makan kat <n:restoran ali> <a:23.40>
+expense/food | <n:kopi> 2 cawan <a:9>
+expense/transport | isi <n:petrol> <a:60> <d:semalam>
+expense/transport | <n:grab> pergi airport <a:rm 72.50>
+expense/transport | <n:tol> plus <a:4.80>
+expense/transport | <n:parking> 3 jam <a:6>
+expense/transport | tukar <n:brake pad> <a:280>
+expense/shopping | <n:shirt> uniqlo <a:79.90>
+expense/shopping | order <n:keyboard> kat shopee <a:159>
+expense/shopping | beli <n:kasut nike> <a:rm320> <d:sabtu lepas>
+expense/home | <n:sewa rumah> <a:1,200>
+expense/home | dah bayar <n:unifi> <a:129>
+expense/home | beli <n:sabun dobi> <a:18.90>
+expense/health | <n:klinik> demam <a:65>
+expense/health | <n:potong rambut> <a:15>
+expense/health | <n:gym> <a:99> <d:hari ni>
+expense/fun | <n:tiket konsert> <a:388>
+expense/fun | tengok <n:wayang> 2 orang <a:42>
+expense/family | bagi <n:mak> <a:500>
+expense/family | <n:yuran sekolah> adik <a:150>
+expense/other | <n:derma masjid> <a:20>
+expense/other | bayar <n:saman> <a:150>
+income | <n:gaji> masuk <a:3000>
+income | <n:gaji> <a:4.5k> <d:25 dec>
+income | ali bayar balik <a:50>
+income | guest <n:homestay> bayar <a:350>
+income | dapat <n:bonus> <a:rm1,500>
+income | <n:refund lazada> <a:39.90> <d:yesterday>
+income | client transfer <a:1200> untuk website
+bill | <n:tnb> <a:85> due <d:5 jan>
+bill | <n:astro> <a:120> setiap bulan
+bill | bayar <n:maxis> <a:98> sebelum <d:15hb>
+bill | <n:loan kereta> <a:780> due <d:hujung bulan>
+bill | kena bayar <n:insurans> <a:200> <d:next week>
+bill | <n:credit card> due <d:friday>
+bill | pay <n:rent> <a:900> by <d:1 feb>
+bill | <n:road tax> <a:90> tarikh akhir <d:20/2>
+task | <n:call plumber> <d:tomorrow>
+task | <n:call mak> malam ni
+task | <n:hantar kereta servis> <d:sabtu ni>
+task | kena <n:siapkan slide> sebelum <d:khamis>
+task | remind me to <n:renew passport> <d:next month>
+task | <n:meeting dengan boss> <d:esok> 10am
+task | <n:beli hadiah mak>
+task | <n:check booking homestay>
+task | jangan lupa <n:ambil parcel> <d:hari ni>
+diary | penat sangat hari ni, kerja sampai pukul 9
+diary | today was a good day, met my old friends
+diary | hujan lebat, tak keluar rumah
+diary | jogging 5km pagi tadi rasa segar
+diary | siap projek website client akhirnya
+diary | bergaduh sikit dengan kawan
+question | berapa aku belanja makan bulan ni
+question | how much did i spend this week
+question | bil apa due minggu ni?
+question | what do i need to do tomorrow

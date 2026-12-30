@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "@fontsource-variable/schibsted-grotesk";
+
+/* A small ruled notebook, like the ones people keep for hutang and belanja.
+   The highlighter strokes are what the brain marked in the message. */
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --color-paper: var(--paper);
+  --color-rule: var(--rule);
+  --color-margin: var(--margin);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-amount: #b4f09a;
+  --color-date: #ffe45c;
+  --color-name: #ffb9d6;
+}
+:root {
+  color-scheme: light dark;
+  --paper: #fafcfd;
+  --rule: #cfe0ec;
+  --margin: #e8776d;
+  --ink: #12382f;
+  --soft: #4b665f;
+  --edge: #8aa39c;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #10211d; --rule: #29443d; --margin: #a8544d; --ink: #e6f2ee; --soft: #a3bdb5; --edge: #5d7a72; }
+}
+@layer base {
+body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); -webkit-text-size-adjust: 100%; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--color-date); color: #12382f; }
+
+}
+
+@layer components {
+.sheet { position: relative; border-left: 2px solid var(--margin); }
+.sheet:has(textarea:focus) { border-left-color: var(--ink); }
+.ruled {
+  --line: 3rem;
+  line-height: var(--line) !important; /* text size classes would change it and break the ruling */
+  background-image: linear-gradient(to bottom, transparent calc(var(--line) - 1px), var(--rule) calc(var(--line) - 1px));
+  background-size: 100% var(--line);
+  background-attachment: local;
+}
+.mark {
+  --pen: transparent;
+  color: #12382f;
+  padding: 0.05em 0.18em;
+  margin: 0 -0.08em;
+  border-radius: 0.25em 0.1em 0.3em 0.12em;
+  background: linear-gradient(var(--pen), var(--pen)) no-repeat left / 100% 100%;
+}
+.mark-AMOUNT { --pen: var(--color-amount); }
+.mark-DATE { --pen: var(--color-date); }
+.mark-NAME { --pen: var(--color-name); }
+.btn { min-height: 2.75rem; padding: 0.5rem 1.1rem; border-radius: 0.5rem; background: var(--ink); color: var(--paper); font-weight: 600; }
+.btn:disabled { opacity: 0.4; }
+.btn-line { min-height: 2.75rem; padding: 0.5rem 0.9rem; border-radius: 0.5rem; border: 1.5px solid var(--edge); color: var(--ink); }
+.btn-line:hover { border-color: var(--ink); }
+}

@@ -1,0 +1,379 @@
+[
+ {
+  "text": "Lunch RM12.50",
+  "tokens": [
+   "lunch",
+   "rm",
+   "12.50"
+  ]
+ },
+ {
+  "text": "TNB 85 due 5 Jan",
+  "tokens": [
+   "tnb",
+   "85",
+   "due",
+   "5",
+   "jan"
+  ]
+ },
+ {
+  "text": "gaji masuk 3,000",
+  "tokens": [
+   "gaji",
+   "masuk",
+   "3,000"
+  ]
+ },
+ {
+  "text": "5/1",
+  "tokens": [
+   "5/1"
+  ]
+ },
+ {
+  "text": "sewa 1.2k",
+  "tokens": [
+   "sewa",
+   "1.2k"
+  ]
+ },
+ {
+  "text": "bayar 5hb",
+  "tokens": [
+   "bayar",
+   "5hb"
+  ]
+ },
+ {
+  "text": "beli 2 ayam 15",
+  "tokens": [
+   "beli",
+   "2",
+   "ayam",
+   "15"
+  ]
+ },
+ {
+  "text": "",
+  "tokens": []
+ },
+ {
+  "text": "   ",
+  "tokens": []
+ },
+ {
+  "text": "😀😀",
+  "tokens": []
+ },
+ {
+  "text": "kopi 😀 5",
+  "tokens": [
+   "kopi",
+   "5"
+  ]
+ },
+ {
+  "text": "berapa?",
+  "tokens": [
+   "berapa",
+   "?"
+  ]
+ },
+ {
+  "text": "don't forget",
+  "tokens": [
+   "don't",
+   "forget"
+  ]
+ },
+ {
+  "text": "touch n go",
+  "tokens": [
+   "touch",
+   "n",
+   "go"
+  ]
+ },
+ {
+  "text": "h&m 90",
+  "tokens": [
+   "h&m",
+   "90"
+  ]
+ },
+ {
+  "text": "j&t 7.50",
+  "tokens": [
+   "j&t",
+   "7.50"
+  ]
+ },
+ {
+  "text": "RM 12",
+  "tokens": [
+   "rm",
+   "12"
+  ]
+ },
+ {
+  "text": "rm12rm",
+  "tokens": [
+   "rm",
+   "12rm"
+  ]
+ },
+ {
+  "text": "12RM",
+  "tokens": [
+   "12rm"
+  ]
+ },
+ {
+  "text": "ron95 50",
+  "tokens": [
+   "ron",
+   "95",
+   "50"
+  ]
+ },
+ {
+  "text": "99 speedmart 32",
+  "tokens": [
+   "99",
+   "speedmart",
+   "32"
+  ]
+ },
+ {
+  "text": "grab15",
+  "tokens": [
+   "grab",
+   "15"
+  ]
+ },
+ {
+  "text": "meeting 10am",
+  "tokens": [
+   "meeting",
+   "10am"
+  ]
+ },
+ {
+  "text": "meeting 10:30",
+  "tokens": [
+   "meeting",
+   "10:30"
+  ]
+ },
+ {
+  "text": "05/01/2027",
+  "tokens": [
+   "05/01/2027"
+  ]
+ },
+ {
+  "text": "5-1-2027",
+  "tokens": [
+   "5-1-2027"
+  ]
+ },
+ {
+  "text": "lunch=12",
+  "tokens": [
+   "lunch",
+   "12"
+  ]
+ },
+ {
+  "text": "lunch - 12",
+  "tokens": [
+   "lunch",
+   "12"
+  ]
+ },
+ {
+  "text": "+500 bonus",
+  "tokens": [
+   "500",
+   "bonus"
+  ]
+ },
+ {
+  "text": "lunch 12.",
+  "tokens": [
+   "lunch",
+   "12"
+  ]
+ },
+ {
+  "text": "lunch 12, ",
+  "tokens": [
+   "lunch",
+   "12"
+  ]
+ },
+ {
+  "text": "lunch 12,petrol 50",
+  "tokens": [
+   "lunch",
+   "12",
+   "petrol",
+   "50"
+  ]
+ },
+ {
+  "text": "１２ kopi",
+  "tokens": [
+   "12",
+   "kopi"
+  ]
+ },
+ {
+  "text": "café 9",
+  "tokens": [
+   "café",
+   "9"
+  ]
+ },
+ {
+  "text": "KOPI-O 2",
+  "tokens": [
+   "kopi-o",
+   "2"
+  ]
+ },
+ {
+  "text": "a_b",
+  "tokens": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "text": "mak’s cake",
+  "tokens": [
+   "mak’s",
+   "cake"
+  ]
+ },
+ {
+  "text": "5Jan",
+  "tokens": [
+   "5jan"
+  ]
+ },
+ {
+  "text": "x2 burger",
+  "tokens": [
+   "x",
+   "2",
+   "burger"
+  ]
+ },
+ {
+  "text": "burger x2",
+  "tokens": [
+   "burger",
+   "x",
+   "2"
+  ]
+ },
+ {
+  "text": "(lunch) 12",
+  "tokens": [
+   "lunch",
+   "12"
+  ]
+ },
+ {
+  "text": "lunch\n12",
+  "tokens": [
+   "lunch",
+   "12"
+  ]
+ },
+ {
+  "text": "#tag 5",
+  "tokens": [
+   "tag",
+   "5"
+  ]
+ },
+ {
+  "text": "rmx",
+  "tokens": [
+   "rmx"
+  ]
+ },
+ {
+  "text": "farm12",
+  "tokens": [
+   "farm",
+   "12"
+  ]
+ },
+ {
+  "text": "1.200,50",
+  "tokens": [
+   "1.200,50"
+  ]
+ },
+ {
+  "text": "100%",
+  "tokens": [
+   "100"
+  ]
+ },
+ {
+  "text": "午餐 12",
+  "tokens": [
+   "午餐",
+   "12"
+  ]
+ },
+ {
+  "text": "i/o",
+  "tokens": [
+   "i",
+   "o"
+  ]
+ },
+ {
+  "text": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ",
+  "tokens": [
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a",
+   "a"
+  ]
+ }
+]

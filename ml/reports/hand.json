@@ -1,0 +1,42 @@
+{
+  "hand_dev": {
+    "model": {
+      "type": 0.9833,
+      "amount": 1.0,
+      "date": 1.0,
+      "name": 0.75,
+      "category": 0.9615,
+      "all_correct": 0.9667,
+      "messages": 60
+    },
+    "rules": {
+      "type": 0.85,
+      "amount": 0.9833,
+      "date": 0.4737,
+      "name": 0.5208,
+      "category": 0.7692,
+      "all_correct": 0.6333,
+      "messages": 60
+    }
+  },
+  "hand_final": {
+    "model": {
+      "type": 0.9833,
+      "amount": 0.9833,
+      "date": 1.0,
+      "name": 0.7551,
+      "category": 0.9231,
+      "all_correct": 0.9333,
+      "messages": 60
+    },
+    "rules": {
+      "type": 0.85,
+      "amount": 1.0,
+      "date": 0.5714,
+      "name": 0.4694,
+      "category": 0.8462,
+      "all_correct": 0.7167,
+      "messages": 60
+    }
+  }
+}

@@ -1,0 +1,61 @@
+# Written by hand and left alone until the end, so the score is honest.
+expense/food | <n:maggi goreng> <a:6.50>
+expense/food | <n:dinner> anniversary <a:rm180>
+expense/food | supper <n:roti john> <a:9> <d:malam tadi>
+expense/food | beli 3 <n:burger> <a:24>
+expense/food | <a:15.90> <n:chicken chop>
+expense/food | belanja officemate <n:lunch> <a:87>
+expense/transport | <n:minyak> motor <a:10>
+expense/transport | <n:mrt> pergi kl <a:3.80>
+expense/transport | reload <n:tng> <a:50>
+expense/transport | repair <n:aircond kereta> <a:450> <d:kelmarin>
+expense/shopping | <n:lampu meja> ikea <a:69>
+expense/shopping | <n:baju melayu> <a:149.90>
+expense/shopping | bought <n:mouse> on lazada <a:45>
+expense/home | <n:air selangor> <a:22.40>
+expense/home | paid <n:electric bill> <a:134.50>
+expense/home | <n:gas dapur> <a:28>
+expense/health | <n:dentist> <a:120>
+expense/health | <n:ubat selsema> kat guardian <a:17.60>
+expense/fun | <n:netflix> <a:54.90>
+expense/fun | main <n:bowling> dengan kawan <a:35>
+expense/fun | <n:hotel> melaka 2 malam <a:360>
+expense/family | <n:duit belanja ayah> <a:300>
+expense/family | <n:pampers> <a:52>
+expense/other | <n:pos laju> <a:8.50>
+expense/other | <n:makanan kucing> <a:32>
+expense/family | <n:deposit pelamin> <a:rm500>
+income | <n:salary> in <a:5200>
+income | jual <n:kerusi lama> dapat <a:80>
+income | <n:claim> petrol masuk <a:145.60>
+income | <n:homestay> weekend ni masuk <a:600>
+income | adik bayar hutang <a:100>
+income | got <a:250> from <n:freelance>
+income | <n:dividen asb> <a:812>
+bill | <n:unifi> <a:139> due <d:10hb>
+bill | <n:spotify> <a:17.50> monthly
+bill | <n:ptptn> <a:150> every month
+bill | jangan lupa bayar <n:sewa> <a:850> <d:1hb>
+bill | <n:cukai pintu> <a:64> sebelum <d:28 feb>
+bill | need to pay <n:car insurance> <a:1.1k> <d:next month>
+bill | <n:bil telefon> <a:60> belum bayar
+bill | <n:katering> balance <a:4000> due <d:1 june>
+task | <n:email client> pasal invoice <d:esok>
+task | <n:beli cat rumah> <d:hujung minggu>
+task | <n:dentist appointment> <d:tuesday> 3pm
+task | <n:cuci homestay> sebelum guest datang <d:jumaat>
+task | nak <n:belajar docker>
+task | <n:push code ke github> <d:malam ni>
+task | <n:ambil baju kat dobi> <d:lusa>
+task | must <n:finish assignment> by <d:monday>
+task | <n:tanya abang pasal kereta>
+diary | tidur lambat semalam, mengantuk kat office
+diary | feeling grateful, family semua datang rumah
+diary | main badminton lepas kerja, kalah teruk
+diary | hari yang sangat sibuk tapi berbaloi
+diary | stuck in traffic for two hours
+diary | cuba resepi baru, jadi!
+question | berapa duit keluar bulan lepas
+question | total petrol this month
+question | ada task apa esok
+question | how much did i earn this month

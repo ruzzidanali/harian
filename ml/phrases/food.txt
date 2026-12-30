@@ -1,0 +1,145 @@
+lunch
+dinner
+breakfast
+sarapan
+makan tengah hari
+makan malam
+makan
+minum
+nasi lemak
+nasi kandar
+nasi ayam
+nasi campur
+nasi goreng
+nasi kerabu
+nasi padang
+roti canai
+roti
+mee goreng
+mee rebus
+maggi goreng
+char kuey teow
+laksa
+satay
+ayam gepuk
+ayam goreng
+burger
+burger ramly
+pizza
+sushi
+tomyam
+murtabak
+cendol
+rojak
+teh tarik
+teh ais
+kopi
+kopi o
+coffee
+latte
+milo ais
+air kelapa
+bubble tea
+tealive
+zus coffee
+starbucks
+mcd
+kfc
+pizza hut
+dominos
+subway
+secret recipe
+mamak
+kedai makan
+warung
+food court
+grabfood
+foodpanda
+shopeefood
+snack
+kuih
+karipap
+pisang goreng
+ais krim
+donut
+cake
+buah
+ayam
+ikan
+ikan bakar
+daging
+sayur
+telur
+susu
+beras
+barang dapur
+groceries
+pasar malam
+pasar
+lotus
+aeon big
+econsave
+mydin
+99 speedmart
+kedai runcit
+gula
+minyak masak
+supper
+iftar
+sahur
+buffet
+steamboat
+bbq
+restoran
+restaurant
+cafe
+kopitiam
+brunch
+tea time
+minum petang
+sup
+bihun
+bihun goreng
+kuey teow
+nasi
+nasi lemak ayam
+lontong
+soto
+bakso
+chicken rice
+fried chicken
+noodles
+ramen
+pasta
+spaghetti
+sandwich
+keropok
+keropok lekor
+durian
+mangga
+cili
+bawang
+tepung
+biskut
+coklat
+chocolate
+jus
+juice
+air mineral
+teh o ais
+sirap
+matcha
+chagee
+marrybrown
+texas chicken
+jaya grocer
+village grocer
+giant
+family mart
+7 eleven
+kk mart
+western food
+seafood
+udang
+sotong
+makan kenduri
